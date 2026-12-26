@@ -1,0 +1,8 @@
+[Plugin]
+Module=zoomtocursor
+IAge=2
+Loader=python3
+Name=Zoom to Cursor
+Description=Zoom to 100% (1 / Ctrl+0) keeps the point under the mouse cursor in place, like older versions
+Authors=Nikolay Yordanov <me@nyordanov.com>
+Copyright=2026 CC-BY-SA
