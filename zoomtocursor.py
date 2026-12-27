@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-2.0-or-later
+
 from gi.repository import GObject, Gio, Eog
 
 def anchor_axis(adj, size, mouse, zoom):
